@@ -1,0 +1,107 @@
+{
+  "projectType": "saas",
+  "projectName": "Café Adriani",
+  "projectDescription": "A web-based administrative management system for a coffee distribution company, digitalizing products, inventory, clients, invoicing, payments, and reporting.",
+  "theme": "almond",
+  "primaryColor": "#d7a210",
+  "lightColor": "#7c6c24",
+  "darkColor": "#0a0805",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "installation"]
+          },
+          {
+            "group": "Architecture",
+            "pages": ["architecture/overview", "architecture/tech-stack", "architecture/project-structure"]
+          }
+        ]
+      },
+      {
+        "tab": "Modules",
+        "groups": [
+          {
+            "group": "Core Modules",
+            "pages": [
+              "modules/dashboard",
+              "modules/products",
+              "modules/inventory",
+              "modules/clients"
+            ]
+          },
+          {
+            "group": "Financial",
+            "pages": [
+              "modules/invoices",
+              "modules/payments",
+              "modules/accounts",
+              "modules/collections"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "modules/users",
+              "modules/administration",
+              "modules/profile"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer Guide",
+        "groups": [
+          {
+            "group": "Development",
+            "pages": [
+              "development/environment-setup",
+              "development/services-api",
+              "development/state-management"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/vercel",
+              "deployment/vps-nginx"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Executive dashboard with metrics, inventory status, and invoice summaries",
+    "Product and inventory management with real-time stock tracking",
+    "Client management organized by zones and distribution blocks",
+    "Invoice creation and grouped visualization per client",
+    "Payment registration and reconciliation with invoice linking",
+    "Collections module with WhatsApp payment reminder integration",
+    "Excel report export filtered by date range and product type",
+    "Real-time notifications via Socket.IO",
+    "JWT-based authentication with role-based access",
+    "Responsive UI built with React, Tailwind CSS, and shadcn/ui"
+  ],
+  "publicApiSurface": [
+    "GET /api/dashboard/clients-demand",
+    "POST /api/dashboard",
+    "POST /api/dashboard/export/v2",
+    "GET /api/products",
+    "POST /api/products",
+    "PUT /api/products/:id",
+    "DELETE /api/products/:id",
+    "GET /api/clients",
+    "POST /api/clients",
+    "GET /api/invoices",
+    "POST /api/invoices",
+    "GET /api/payments",
+    "POST /api/payments",
+    "GET /api/inventory",
+    "GET /api/users",
+    "POST /api/auth/login"
+  ]
+}
